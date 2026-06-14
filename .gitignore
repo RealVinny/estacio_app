@@ -43,3 +43,7 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Permite incluir instaladores APKs específicos
+!/install/
+!/install/**/*.apk
