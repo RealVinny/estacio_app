@@ -29,9 +29,13 @@ Para facilitar a avaliação, os arquivos compilados (APKs) estão disponíveis 
 3. Transfira o arquivo para o Android e execute a instalação (autorize "fontes desconhecidas" se solicitado).
 
 ### Versões Disponíveis:
-- **[APK Padrão (FAT)](./install/android/fat/app-release.apk):** Recomendado. Funciona em qualquer celular Android moderno.
-- **[APK ARM64](./install/android/arm64/app-release-arm64.apk):** Otimizado para celulares 64 bits (mais comuns atualmente).
-- **[APK ARM v7a](./install/android/v7a/app-release-v7a.apk):** Para dispositivos Android mais antigos (32 bits).
+
+| Arquitetura | Arquivo                                                                 | Descrição |
+| :--- |:------------------------------------------------------------------------| :--- |
+| **Universal (FAT)** | [app-release.apk](instaladores/app-release.apk)                         | Versão completa que funciona em todos os dispositivos (arquivo maior). |
+| **ARM64 (v8a)** | [app-arm64-v8a-release.apk](instaladores/app-arm64-v8a-release.apk)     | Otimizado para celulares modernos (Samsung S10+, iPhone 11+, Xiaomi novos). |
+| **ARM v7a** | [app-armeabi-v7a-release.apk](instaladores/app-armeabi-v7a-release.apk) | Para celulares Android mais antigos ou modelos de entrada. |
+| **x86_64** | [app-x86_64-release.apk](instaladores/app-x86_64-release.apk)           | Versão para emuladores Android em computadores. |
 
 ---
 
